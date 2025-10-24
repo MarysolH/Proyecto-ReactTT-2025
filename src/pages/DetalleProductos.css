@@ -1,0 +1,157 @@
+/* ===== Layout general ===== */
+.detalle-producto {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  align-items: flex-start;
+  background-color: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+  width: 90%;
+  max-width: 1200px;
+  margin: 3rem auto;
+}
+
+.detalle-imagen {
+  flex: 1.2;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; 
+  padding: 1rem;
+}
+
+.detalle-imagen img {
+  width: 100%;
+  max-width: 500px; 
+  border-radius: 12px;
+  
+  object-fit: contain;
+}
+
+
+/* ===== Información ===== */
+.detalle-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  color: #333;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.detalle-info h2,
+.detalle-info p,
+.detalle-info .detalle-precio,
+.detalle-info .selector-cantidad{
+  margin-left: 0;
+  padding-left: 0;
+}
+
+.detalle-info h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #111;  
+}
+
+.descripcion {
+  font-size: 1.1rem;  
+}
+
+.detalle {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.5;
+  align-items: flex-start;
+  text-align: left
+}
+
+.detalle-info hr {
+  margin: 0.2rem 0;
+  border: none;
+  border-top: 1px solid #ddd;
+}
+
+.precio {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #EA9E3D;
+}
+
+/* ===== Acciones ===== */
+.acciones {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.selector-cantidad {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.selector-cantidad button {
+  background-color: #EA9E3D;
+  color: white;
+  border: none;
+  padding: 0.3rem 0.8rem;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.selector-cantidad button:hover {
+  background-color: #d6872f;
+}
+
+.selector-cantidad span {
+  padding: 0.4rem 1rem;
+  background-color: #fff;
+  font-weight: 500;
+}
+
+/* ===== Botones ===== */
+.btn-agregar {
+  background-color: #EA9E3D;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-agregar:hover {
+  background-color: #d6872f;
+  transform: translateY(-2px);
+}
+
+.btn-volver {
+  margin-top: 1rem;
+  color: #555;
+  text-decoration: underline;
+  align-self: flex-start;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .detalle-producto {
+    flex-direction: column;
+    align-items: center;
+    text-align: left;
+  }
+
+  .detalle-info {
+    align-items: flex-start;
+  }
+
+  .btn-volver {
+    align-self: flex-start;
+  }
+}

@@ -1,0 +1,132 @@
+/* ===== Productos ===== */
+
+#lista-productos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 2rem;
+  padding: 2rem 0;
+  list-style: none;
+}
+
+#lista-productos li {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+  text-align: center;
+  transition: all 0.3s ease;
+
+  display: flex;
+  flex-direction: column; 
+  justify-content: space-between; 
+  height: 100%; 
+}
+
+#lista-productos li:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+#lista-productos h2 {
+  font-size: 1.3rem;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+#lista-productos p {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 1rem;
+}
+
+#lista-productos img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  margin-top: 1rem;
+}
+
+/* ===== BOTONES ===== */
+
+
+
+#lista-productos button {
+  background-color: #EA9E3D;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  margin: 0.4rem;
+  transition: all 0.3s ease;
+   
+}
+
+#lista-productos button:hover {
+  background-color: #d6872f;
+  transform: translateY(-2px);
+}
+
+.detalle-btn{
+  width: 94%;
+}
+
+/* ===== Loading / Error ===== */
+
+main p {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #444;
+ 
+}
+
+/* Selector de cantidades compacto para Productos */
+.selector-mini {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #ccc;
+  background-color: white;
+  width: 100%;
+   
+  height: 2.6rem; 
+  margin: 0.4rem auto;
+  border-radius: 8px;
+  overflow: hidden;
+  box-sizing: border-box;
+  
+}
+
+.selector-mini button {
+  background-color: #EA9E3D;
+  color: white;
+  border: none;
+  width: 2.6rem; 
+  height: 100%;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  display: flex;           
+  align-items: center;     
+  justify-content: center;
+  padding: 0;
+  margin: 0;  
+}
+
+.selector-mini button:hover {
+  background-color: #d6872f;
+}
+
+.selector-mini span {
+  flex: 1;
+  text-align: center;
+  font-weight: 500;
+  color: #333;
+  line-height: 2.6rem;
+  background-color: #fff;
+  
+}
+

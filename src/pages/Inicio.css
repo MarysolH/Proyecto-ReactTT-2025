@@ -1,0 +1,55 @@
+/* Inicio.css */
+
+/* Contenedor interno específico de la página */
+.inicio-container {
+  text-align: center;
+  padding: 2rem;
+  background-color: transparent; 
+}
+
+/* Títulos */
+.inicio-container h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.inicio-container h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  font-weight: 400;
+}
+
+/* Banner */
+.inicio-container img.banner {
+  width: 100%;
+  max-width: 1200px;
+  border-radius: 12px;
+  margin: 1.5rem 0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Párrafos de bienvenida */
+.bienvenida {
+  font-size: 1.15rem;
+  color: #333;
+  line-height: 1.6;
+  margin: 1rem auto 2rem auto;
+  max-width: 1000px;
+}
+
+/* Botones y links (si luego agregas) */
+.inicio-container a {
+  display: inline-block;
+  margin: 1rem 0.5rem;
+  padding: 0.5rem 1rem;
+  background-color: #EA9E3D; 
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+.inicio-container a:hover {
+  background-color: #d98a2f; 
+  transform: translateY(-2px);
+}

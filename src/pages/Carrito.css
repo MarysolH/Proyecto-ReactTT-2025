@@ -1,0 +1,205 @@
+/* Contenedor principal */
+.carrito-container {
+  padding: 2rem;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin-top: 4rem;
+}
+
+/* Lista de productos */
+.lista-carrito {
+  list-style: none;
+  margin: 1rem 0;
+  padding: 0;
+}
+
+.item-carrito {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.item-nombre {
+  font-weight: 500;
+}
+
+.item-precio {
+  font-weight: 600;
+  color: #EA9E3D;
+}
+
+/* Total del carrito */
+.total-carrito {
+  margin-top: 1rem;
+  font-size: 1.2rem;
+  text-align: right;
+  font-weight: 600;
+  color: #222;
+}
+
+/* Botones */
+.botones-carrito {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 1.5rem;
+  gap: 1rem;
+}
+
+.btn-vaciar,
+.btn-pagar {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-vaciar {
+  background-color: #aba7a7;
+  color: white;
+}
+
+.btn-vaciar:hover {
+  background-color: #7a7676;
+}
+
+.btn-pagar {
+  background-color: #EA9E3D;
+  color: white;
+}
+
+.btn-pagar:hover {
+  background-color: #d98818;
+}
+
+/* Mensaje carrito vacío */
+.carrito-container p {
+  text-align: center;
+  margin-top: 2rem;
+  font-style: italic;
+  color: #555;
+}
+
+.carrito-tabla {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.carrito-row {
+  display: grid;
+  grid-template-columns: 100px 1fr 100px 80px 100px;
+  align-items: center;
+  gap: 1rem;
+}
+
+.carrito-header {
+  font-weight: 600;
+  color: #333;
+}
+
+.col-producto img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.col-descripcion {
+  font-weight: 500;
+}
+
+.col-precio,
+.col-cantidad,
+.col-subtotal {
+  text-align: center;
+}
+
+.col-cantidad {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.col-cantidad button {
+  width: 25px;
+  height: 25px;
+  font-size: 1rem;
+  border: none; 
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.col-cantidad span {
+  min-width: 20px;
+  text-align: center;
+}
+
+.col-cantidad {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc; 
+  width: 80px; 
+  justify-content: space-between;
+  padding: 2px 5px;
+  box-sizing: border-box;
+}
+
+.cantidad-btn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 1rem;
+  padding: 0;
+  width: 25px;
+  height: 25px;
+}
+
+.cantidad-num {
+  text-align: center;
+  flex: 1;
+}
+
+/* --- Sección datos del usuario --- */
+.usuario-info {
+  margin-bottom: 0.5rem;
+}
+
+.usuario-info h2 {
+  font-size: 1.2rem;
+  color: #333;
+  margin-bottom: 0.4rem;
+}
+
+.usuario-linea {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.1rem 0.2rem;
+}
+
+.usuario-datos {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+.usuario-linea p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+
+
+.btn-cerrar:hover {
+  background-color: #7a7676;
+}
+

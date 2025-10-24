@@ -1,0 +1,88 @@
+/* ===== GLOBAL ===== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* ocupa toda la altura de la ventana */
+}
+
+body, html {
+  height: 100%;
+  background-color: #f0f0f5;
+  color: #222;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; 
+}
+
+/* Contenedor global para todas las páginas */
+.main-container {
+  width: 100%; 
+  max-width: 1200px; 
+  margin: 0 auto;
+  padding-top: 40px;
+  flex: 1; 
+}
+
+
+/* ===== NAVBAR ===== */
+nav {
+  background-color: #EA9E3D;
+  padding: 1rem 2rem;
+  box-shadow: 0px 0px 2px 1px black;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav li {
+  display: inline-block;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background-color: #EA9E3D;
+  color: white;
+  text-align: center;
+  padding: 1rem 0;
+  box-shadow: 0 -2px 5px rgba(0,0,0,0.2);
+}
+footer p {
+  margin: 0;
+  font-weight: 500;
+  font-size: 0.9rem;
+}

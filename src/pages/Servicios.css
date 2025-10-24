@@ -1,0 +1,53 @@
+.servicios-container {
+  text-align: center;
+  padding: 2rem 0;
+}
+
+.servicios-container h1 {
+  color: #222;
+  margin-bottom: 0.5rem;
+  font-size: 2rem;
+}
+
+.intro {
+  font-size: 1.1rem;
+  color: #555;
+  max-width: 700px;
+  margin: 0 auto 2rem;
+}
+
+.servicios-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.servicio-card {
+  margin-top: 40px;
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.servicio-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.servicio-card img {
+  width: 100px;
+  height: 120px;
+  margin-bottom: 1rem;
+}
+
+.servicio-card h3 {
+  color: #EA9E3D;
+  margin-bottom: 0.5rem;
+}
+
+.servicio-card p {
+  font-size: 0.95rem;
+  color: #444;
+}
